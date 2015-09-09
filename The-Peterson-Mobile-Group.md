@@ -5,8 +5,7 @@ When we are buying our mobile phones, it is already equipped with gadgets which 
 <br><br>
 That is why when these accessories fail to function, we are required to purchase a replacement. The question now is on where and what accessory to buy. 
 <br><br>
-<u><a href="http://adalieu13.weebly.com/blog/mobile-phone-basics-original-vs-generic
-">The Peterson Group</a></u>, Taiwan-based mobile phone accessories and laptop peripherals expert and supplier explains the different types of accessories:
+<u><a href="https://www.facebook.com/thepetersongroupwholesaler">The Peterson Group</a></u>, Taiwan-based mobile phone accessories and laptop peripherals expert and supplier explains the different types of accessories:
 <br><br>
 <b>1.	OEM (Original)</b>
 <br><br>
