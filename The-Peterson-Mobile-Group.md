@@ -1,6 +1,6 @@
 <div align="justify">
-# **Mobile Phone Basics: Original vs. Generic Header**
-<br><br>
+<h1>Mobile Phone Basics: Original vs. Generic Header</h1>
+
 When we are buying our mobile phones, it is already equipped with gadgets which are needed for a mobile phone to function properly. The package may include the mobile phone charger, headset and some even throws an extra memory card inside the box. These products are undeniable necessities which we also use almost everyday.
 <br><br>
 That is why when these accessories fail to function, we are required to purchase a replacement. The question now is on where and what accessory to buy. 
